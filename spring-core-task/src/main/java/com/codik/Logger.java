@@ -1,0 +1,12 @@
+package com.codik;
+
+public class Logger {
+
+    private Logger() {}
+
+    private static final Logger instance = new Logger();
+
+    public static Logger getInstance() {
+        return instance;
+    }
+}
